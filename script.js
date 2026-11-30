@@ -1,5 +1,5 @@
 // Toggle the mobile menu
-const menuButton = document.getElementById('menu-button');
+const menuButton = document.getElementById('menuButton');
 const nav = document.getElementById('nav');
 menuButton.addEventListener('click', () => {
   nav.classList.toggle('open');

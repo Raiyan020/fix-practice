@@ -38,7 +38,7 @@ main { max-width: 960px; margin: 0 auto; padding: 24px; }
 section { margin-bottom: 40px; }
 img { max-width: 100%; border-radius: 8px; }
 
-.cards { display: flex; gap: 16px; width: 960px; }
+.cards { display: flex; gap: 16px; }
 .card {
   flex: 1;
   background: #fff;
@@ -46,7 +46,7 @@ img { max-width: 100%; border-radius: 8px; }
   border-radius: 10px;
   border: 1px solid #eadfce;
 }
-.card p { color: #b5b5b5; }
+.card p { color: #2b2b2b; }
 
 footer { text-align: center; padding: 24px; background: #f1e6d3; }
 
@@ -63,4 +63,5 @@ footer { text-align: center; padding: 24px; background: #f1e6d3; }
     border-radius: 8px;
   }
   nav.open { display: flex; }
+  .cards { flex-direction: column; }
 }
